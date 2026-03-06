@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block title %}Новости{% endblock %}
+
+{% block content %}
+<div class="container news-section">
+
+    <h1 class="section-title">Новости кафедры</h1>
+    <form method="get" class="filter-form">
+
+        <select name="year">
+            <option value="">Все годы</option>
+            {% for y in years %}
+            <option value="{{ y }}" {% if y|stringformat:"s" == selected_year %}selected{% endif %}>
+                {{ y }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <select name="month">
+            <option value="">Все месяцы</option>
+            {% for m in "123456789101112"|make_list %}
+            <option value="{{ m }}" {% if m == selected_month %}selected{% endif %}>
+                {{ m }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Фильтровать</button>
+    </form>
+
+    <div class="news-grid">
+        {% for n in page_obj %}
+        <div class="news-card">
+
+            {% if n.image %}
+                <img src="{{ n.image.url }}" alt="{{ n.title }}" class="news-media">
+            {% elif n.video %}
+                <video controls class="news-media">
+                    <source src="{{ n.video.url }}" type="video/mp4">
+                </video>
+            {% endif %}
+
+            <div class="news-body">
+                <p class="news-date">{{ n.date }}</p>
+                <h3 class="news-title">{{ n.title }}</h3>
+                <p class="news-text">
+                    {{ n.content|truncatewords:25 }}
+                </p>
+
+                <a href="{% url 'news_detail' n.pk %}" class="read-more">
+                    Читать полностью →
+                </a>
+            </div>
+
+        </div>
+        {% empty %}
+        <p>Новостей пока нет.</p>
+        {% endfor %}
+    </div>
+
+    <div class="pagination">
+
+        {% if page_obj.has_previous %}
+            <a href="?page=1">&laquo; Первая</a>
+            <a href="?page={{ page_obj.previous_page_number }}">Назад</a>
+        {% endif %}
+
+        <span>
+            Страница {{ page_obj.number }} из {{ page_obj.paginator.num_pages }}
+        </span>
+
+        {% if page_obj.has_next %}
+            <a href="?page={{ page_obj.next_page_number }}">Вперёд</a>
+            <a href="?page={{ page_obj.paginator.num_pages }}">Последняя &raquo;</a>
+        {% endif %}
+
+    </div>
+
+
+</div>
+{% endblock %}

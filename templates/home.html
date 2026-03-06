@@ -1,0 +1,66 @@
+
+{% extends 'base.html' %}
+{% block title %}Главная{% endblock %}
+
+
+{% block content %}
+
+{% if news %}
+<section class="latest-news">
+  <div class="latest-card">
+    {% with item=news.0 %}
+      {% if item.image %}
+        <img src="{{ item.image.url }}" alt="{{ item.title }}" class="latest-media">
+      {% elif item.video %}
+        <video controls class="latest-media">
+          <source src="{{ item.video.url }}" type="video/mp4">
+          Ваш браузер не поддерживает видео.
+        </video>
+      {% endif %}
+
+      <div class="latest-content">
+        <p class="latest-label">Самая свежая новость</p>
+        <h2 class="latest-title">{{ item.title }}</h2>
+        <p class="latest-description">
+          {{ item.content|truncatewords:40 }}
+        </p>
+        <a href="{% url 'news_detail' item.id %}" class="btn btn-primary">
+          Читать полностью
+        </a>
+      </div>
+    {% endwith %}
+  </div>
+</section>
+{% endif %}
+
+
+<h2 class="section-title">Последние новости</h2>
+
+<div class="news-list">
+  {% for item in news %}
+    <div class="news-card">
+      {% if item.image %}
+        <img src="{{ item.image.url }}" alt="{{ item.title }}" class="news-media">
+      {% elif item.video %}
+        <video controls class="news-media">
+          <source src="{{ item.video.url }}" type="video/mp4">
+          Ваш браузер не поддерживает видео.
+        </video>
+      {% endif %}
+
+      <div class="news-content">
+        <p class="news-date">{{ item.date }}</p>
+        <h3 class="news-title">{{ item.title }}</h3>
+        <p class="news-description">{{ item.content|truncatewords:25 }}</p>
+        <a href="{% url 'news_detail' item.id %}" class="btn btn-primary btn-sm mt-2">
+          Читать полностью
+        </a>
+      </div>
+    </div>
+  {% empty %}
+    <p>Новостей пока нет.</p>
+  {% endfor %}
+</div>
+
+
+{% endblock %}

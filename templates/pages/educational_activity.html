@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<section class="dept-digital-edu-v2__wrapper container py-5">
+
+    <!-- HERO -->
+    <div class="dept-digital-edu-v2__hero text-center">
+        <h1>Образовательная деятельность</h1>
+        <p>
+            Современное IT-образование на стыке программирования,
+            медиаиндустрии и цифровых технологий.
+        </p>
+    </div>
+
+    <!-- Направление -->
+    <div class="dept-digital-edu-v2__block">
+        <h2><i class="bi bi-mortarboard"></i> Направление подготовки</h2>
+
+        <div class="dept-digital-edu-v2__card-grid">
+
+            <div class="dept-digital-edu-v2__card">
+                <i class="bi bi-code-slash"></i>
+                <h5>Проектирование ПО</h5>
+                <p>Разработка и сопровождение информационных систем.</p>
+            </div>
+
+            <div class="dept-digital-edu-v2__card">
+                <i class="bi bi-cpu"></i>
+                <h5>Технологические процессы</h5>
+                <p>Автоматизация и цифровизация производственных процессов.</p>
+            </div>
+
+            <div class="dept-digital-edu-v2__card">
+                <i class="bi bi-diagram-3"></i>
+                <h5>Управление проектами</h5>
+                <p>Командная работа и внедрение IT-решений.</p>
+            </div>
+
+            <div class="dept-digital-edu-v2__card">
+                <i class="bi bi-gear-wide-connected"></i>
+                <h5>Эксплуатация систем</h5>
+                <p>Администрирование и сопровождение цифровых сервисов.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Технологии -->
+    <div class="dept-digital-edu-v2__block">
+        <h2><i class="bi bi-lightning-charge"></i> Технологический стек</h2>
+
+        <div class="dept-digital-edu-v2__tech-stack">
+            <span>C++</span>
+            <span>PHP</span>
+            <span>JavaScript</span>
+            <span>Java</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>Kotlin</span>
+            <span>SQL</span>
+            <span>Data Analysis</span>
+        </div>
+    </div>
+
+    <!-- Практика -->
+    <div class="dept-digital-edu-v2__block">
+        <h2><i class="bi bi-building"></i> Производственная практика</h2>
+
+        <div class="dept-digital-edu-v2__practice-grid">
+            <div>Издательство «Аркус»</div>
+            <div>Типография «Print Express»</div>
+            <div>ОАО «Учкун»</div>
+            <div>ИД «Калем»</div>
+            <div>ОсОО «Kirland»</div>
+            <div>ОсОО «Скайнет»</div>
+        </div>
+    </div>
+
+    <!-- Трудоустройство -->
+    <div class="dept-digital-edu-v2__block dept-digital-edu-v2__highlight">
+        <h2><i class="bi bi-briefcase"></i> Карьера выпускников</h2>
+
+        <p>
+            Выпускники работают в IT-компаниях, медиахолдингах,
+            digital-агентствах, телерадиокомпаниях и государственных структурах.
+        </p>
+
+        <div class="dept-digital-edu-v2__career-tags">
+            <span>Software Developer</span>
+            <span>Web Engineer</span>
+            <span>Data Analyst</span>
+            <span>System Administrator</span>
+            <span>Media IT Specialist</span>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

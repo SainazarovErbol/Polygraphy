@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/dept-poly-applicant-v1.css' %}">
+
+<section class="dept-poly-applicant-v1__hero">
+    <div class="container text-center">
+        <h1 class="dept-poly-applicant-v1__hero-title">
+            Твое будущее начинается здесь
+        </h1>
+        <p class="dept-poly-applicant-v1__hero-subtitle">
+            Кафедра «Полиграфия» им. К.К. Курманалиева — 
+            место, где технологии встречаются с творчеством.
+        </p>
+        <a href="#apply" class="dept-poly-applicant-v1__cta-btn">
+            Подать заявку
+        </a>
+    </div>
+</section>
+
+<section class="dept-applicant-video-fallback">
+
+  <div class="dept-applicant-video-fallback__wrapper">
+    <a href="https://www.youtube.com/watch?v=kPAw0N6icco" target="_blank">
+      <img src="https://img.youtube.com/vi/kPAw0N6icco/maxresdefault.jpg" alt="Видео о кафедре">
+    </a>
+  </div>
+
+</section>
+
+
+<section class="dept-poly-applicant-v1__why container py-5">
+    <h2 class="dept-poly-applicant-v1__section-title text-center">
+        Почему выбирают нас
+    </h2>
+
+    <div class="dept-poly-applicant-v1__cards-grid">
+
+        <div class="dept-poly-applicant-v1__card">
+            <h4>Единственная кафедра направления</h4>
+            <p>
+                Уникальная образовательная база с историей,
+                научной школой и сильной репутацией.
+            </p>
+        </div>
+
+        <div class="dept-poly-applicant-v1__card">
+            <h4>Современные технологии</h4>
+            <p>
+                Цифровая печать, издательские системы,
+                компьютерная верстка и современные решения.
+            </p>
+        </div>
+
+        <div class="dept-poly-applicant-v1__card">
+            <h4>Практика и реальный опыт</h4>
+            <p>
+                Обучение не только по книгам —
+                работа с оборудованием и реальными проектами.
+            </p>
+        </div>
+
+        <div class="dept-poly-applicant-v1__card">
+            <h4>Перспектива трудоустройства</h4>
+            <p>
+                Востребованные специалисты в издательствах,
+                типографиях и медиа-компаниях.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="dept-poly-applicant-v1__study py-5">
+    <div class="container">
+        <h2 class="dept-poly-applicant-v1__section-title text-center">
+            Что ты будешь изучать
+        </h2>
+
+        <ul class="dept-poly-applicant-v1__study-list">
+            <li>Полиграфические технологии</li>
+            <li>Дизайн печатной продукции</li>
+            <li>Издательское дело</li>
+            <li>Компьютерная верстка</li>
+            <li>Цифровая печать</li>
+            <li>Инженерные и технические дисциплины</li>
+        </ul>
+    </div>
+</section>
+
+<section class="dept-poly-applicant-v1__career container py-5">
+    <h2 class="dept-poly-applicant-v1__section-title text-center">
+        Кем ты сможешь работать
+    </h2>
+
+    <div class="dept-poly-applicant-v1__career-grid">
+        <div>Технолог полиграфического производства</div>
+        <div>Дизайнер печатной продукции</div>
+        <div>Специалист по цифровой печати</div>
+        <div>Редактор и специалист издательства</div>
+        <div>Руководитель типографии</div>
+        <div>Специалист по допечатной подготовке</div>
+    </div>
+</section>
+
+<section class="dept-poly-applicant-v1__conditions py-5">
+    <div class="container">
+        <h2 class="dept-poly-applicant-v1__section-title text-center">
+            Условия поступления
+        </h2>
+
+        <div class="dept-poly-applicant-v1__conditions-box">
+            <p><strong>Форма обучения:</strong> Очная</p>
+            <p><strong>Срок обучения:</strong> 4 года</p>
+            <p><strong>Основа:</strong> Бюджет и контракт</p>
+            <p><strong>Необходимые предметы:</strong> уточняются в приемной комиссии</p>
+        </div>
+    </div>
+</section>
+
+<section class="dept-poly-applicant-v1__apply container py-5" id="apply">
+    <div class="dept-poly-applicant-v1__apply-box text-center">
+        <h2>Сделай шаг к своему будущему</h2>
+        <p>
+            Не откладывай решение. Выбери профессию,
+            которая соединяет технологии, креатив и реальный результат.
+        </p>
+        <a href="#" class="dept-poly-applicant-v1__cta-btn">
+            Связаться с кафедрой
+        </a>
+    </div>
+</section>
+
+{% endblock %}

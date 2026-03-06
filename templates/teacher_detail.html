@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}{{ teacher.name }}{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+
+    <!-- Информация о преподавателе -->
+<div class="row mb-4 align-items-start">
+    <div class="col-md-3">
+        {% if teacher.photo %}
+            <img src="{{ teacher.photo.url }}"
+                 class="img-fluid profile-img rounded shadow">
+        {% endif %}
+    </div>
+
+    <div class="col-md-9">
+        <h2>{{ teacher.name }}</h2>
+        <p><strong>Должность:</strong> {{ teacher.position }}</p>
+        <p>{{ teacher.bio }}</p>
+        <p><strong>Email:</strong> {{ teacher.email }}</p>
+    </div>
+</div>
+
+
+    <!-- Материалы -->
+    <h3 class="mb-3">Учебные материалы</h3>
+
+    {% for group in materials_by_category %}
+        <div class="mb-4">
+            <h5 class="text-primary">{{ group.category.name }}</h5>
+
+            <div class="list-group">
+                {% for material in group.materials %}
+                    <div class="list-group-item">
+                        <strong>{{ material.title }}</strong>
+                        <br>
+                        <a href="{{ material.file.url }}" target="_blank" class="btn btn-sm btn-outline-secondary mt-2">
+                            Скачать
+                        </a>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    {% empty %}
+        <p>Материалы пока не добавлены.</p>
+    {% endfor %}
+
+</div>
+{% endblock %}

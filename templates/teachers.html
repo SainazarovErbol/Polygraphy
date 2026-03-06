@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Преподаватели{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+
+    <h2 class="mb-4">Преподаватели кафедры</h2>
+
+    <div class="row">
+        {% for teacher in teachers %}
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+
+                    {% if teacher.photo %}
+                        <img src="{{ teacher.photo.url }}" class="card-img-top" style="height: 250px; object-fit: cover;">
+                    {% endif %}
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">{{ teacher.name }}</h5>
+                        <p class="card-text text-muted">{{ teacher.position }}</p>
+
+                        <div class="mt-auto">
+                            <a href="{% url 'teacher_detail' teacher.id %}" class="btn btn-primary w-100">
+                                Подробнее
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        {% empty %}
+            <p>Преподаватели пока не добавлены.</p>
+        {% endfor %}
+    </div>
+
+</div>
+{% endblock %}

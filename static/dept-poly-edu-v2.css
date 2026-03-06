@@ -1,0 +1,114 @@
+/* ===== Namespace: dept-digital-edu-v2 ===== */
+
+.dept-digital-edu-v2__wrapper {
+    background: #f9fbff;
+}
+
+/* HERO */
+.dept-digital-edu-v2__hero {
+    margin-bottom: 60px;
+}
+
+.dept-digital-edu-v2__hero h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+.dept-digital-edu-v2__hero p {
+    color: #555;
+    max-width: 700px;
+    margin: 15px auto 0;
+}
+
+/* BLOCK */
+.dept-digital-edu-v2__block {
+    margin-bottom: 70px;
+}
+
+.dept-digital-edu-v2__block h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+
+/* CARDS */
+.dept-digital-edu-v2__card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.dept-digital-edu-v2__card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.dept-digital-edu-v2__card:hover {
+    transform: translateY(-6px);
+}
+
+.dept-digital-edu-v2__card i {
+    font-size: 30px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* TECH STACK */
+.dept-digital-edu-v2__tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.dept-digital-edu-v2__tech-stack span {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* PRACTICE */
+.dept-digital-edu-v2__practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.dept-digital-edu-v2__practice-grid div {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+/* CAREER */
+.dept-digital-edu-v2__highlight {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.dept-digital-edu-v2__highlight h2 {
+    color: white;
+}
+
+.dept-digital-edu-v2__career-tags {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.dept-digital-edu-v2__career-tags span {
+    background: rgba(255,255,255,0.2);
+    padding: 8px 14px;
+    border-radius: 20px;
+}

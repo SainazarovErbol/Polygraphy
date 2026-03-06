@@ -1,0 +1,469 @@
+/* ===== Общие стили ===== */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* ===== Заголовки ===== */
+
+h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* ===== Карточки преподавателей ===== */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 14px;
+}
+
+/* ===== Кнопки ===== */
+
+.btn {
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: white;
+}
+
+
+
+/* ===== Материалы ===== */
+
+.list-group-item {
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #e3e6ea;
+    transition: 0.2s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+}
+
+/* ===== Фильтры ===== */
+
+form select {
+    border-radius: 8px;
+}
+
+/* ===== Разделители ===== */
+
+hr {
+    margin: 30px 0;
+}
+
+/* ===== Адаптив ===== */
+
+@media (max-width: 768px) {
+    .card-img-top {
+        height: 200px !important;
+    }
+}
+
+/* ===== BODY BACKGROUND ===== */
+
+body {
+    background: linear-gradient(135deg, #eef2f7, #f8fafc);
+    min-height: 100vh;
+}
+
+/* ===== MAIN WRAPPER ===== */
+
+.main-wrapper {
+    padding-top: 50px;
+    padding-bottom: 60px;
+}
+
+/* ===== CONTENT CONTAINER ===== */
+
+.content-container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===== АНИМАЦИЯ ПОЯВЛЕНИЯ ===== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== ЗАГОЛОВКИ ===== */
+
+h1, h2, h3 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* ===== ССЫЛКИ ===== */
+
+a {
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+/* ===== КАРТОЧКИ ===== */
+
+.card {
+    border: none;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== СПИСКИ МАТЕРИАЛОВ ===== */
+
+.list-group-item {
+    border-radius: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #e6e9ef;
+    transition: 0.2s ease;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+    transform: scale(1.01);
+}
+
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 768px) {
+    .content-container {
+        padding: 20px;
+    }
+}
+/* ===== СЕКЦИЯ НОВОСТЕЙ ===== */
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+/* ===== СПИСОК НОВОСТЕЙ ===== */
+
+.news-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* ===== КАРТОЧКА НОВОСТИ ===== */
+
+.news-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== ИЗОБРАЖЕНИЕ ===== */
+
+.news-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* ===== КОНТЕНТ НОВОСТИ ===== */
+
+.news-content {
+    padding: 20px;
+}
+
+.news-date {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.news-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.news-description {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.5;
+}
+/* ===== МЕДИА В КАРТОЧКЕ ===== */
+
+.news-media {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover; /* фото масштабируется, центр кадра сохраняется */
+    border-bottom: 1px solid #eee;
+    display: block;
+}
+
+/* видео */
+.news-card video.news-media {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+/* Контент карточки */
+.news-content {
+    padding: 15px 20px;
+}
+/* Новости  */
+/* ===== СЕКЦИЯ ===== */
+
+.news-section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+/* ===== СЕТКА ===== */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* ===== КАРТОЧКА ===== */
+
+.news-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== МЕДИА ===== */
+
+.news-media {
+    width: 100%;
+    height: 240px;
+    object-fit: cover; /* спасает от разных размеров */
+    display: block;
+}
+
+/* ===== ТЕКСТ ===== */
+
+.news-body {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-date {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 8px;
+}
+
+.news-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.news-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+    flex-grow: 1;
+}
+
+/* ===== КНОПКА ===== */
+
+.read-more {
+    margin-top: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #0d6efd;
+    transition: 0.2s;
+}
+
+.read-more:hover {
+    color: #084298;
+}
+/* ===== ФИЛЬТР ===== */
+
+.filter-form {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.filter-form select,
+.filter-form button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.filter-form button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.filter-form button:hover {
+    background: #084298;
+}
+
+/* ===== ПАГИНАЦИЯ ===== */
+
+.pagination {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.pagination a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: 500;
+}
+
+.pagination span {
+    margin: 0 15px;
+    font-weight: 600;
+}
+/* ===== Страница входа ===== */
+/* ===== Страница История ===== */
+
+.about-section {
+    max-width: 900px;
+}
+
+.page-header h2 {
+    font-weight: 600;
+    color: #0d6efd;
+}
+
+.title-line {
+    width: 60px;
+    height: 3px;
+    background-color: #0d6efd;
+    margin: 10px auto 0;
+    border-radius: 3px;
+}
+
+.about-content p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+/* Таймлайн */
+.timeline {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 20px;
+}
+
+.timeline li {
+    display: flex;
+    margin-bottom: 15px;
+    align-items: flex-start;
+}
+
+.timeline .year {
+    font-weight: 600;
+    color: #0d6efd;
+    min-width: 70px;
+}
+
+.timeline div {
+    flex: 1;
+    color: #444;
+}

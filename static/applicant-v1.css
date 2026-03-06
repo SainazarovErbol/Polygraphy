@@ -1,0 +1,149 @@
+/* ===== Namespace: dept-poly-applicant-v1 ===== */
+
+.dept-poly-applicant-v1__hero {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #fff;
+    padding: 100px 20px;
+}
+
+.dept-poly-applicant-v1__hero-title {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.dept-poly-applicant-v1__hero-subtitle {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.dept-poly-applicant-v1__cta-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #fff;
+    color: #1e3a8a;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.dept-poly-applicant-v1__cta-btn:hover {
+    background: #e0e7ff;
+}
+
+/* Sections */
+
+.dept-poly-applicant-v1__section-title {
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #1e3a8a;
+}
+
+/* Cards */
+
+.dept-poly-applicant-v1__cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.dept-poly-applicant-v1__card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.dept-poly-applicant-v1__card:hover {
+    transform: translateY(-5px);
+}
+
+/* Study */
+
+.dept-poly-applicant-v1__study {
+    background: #f4f6ff;
+}
+
+.dept-poly-applicant-v1__study-list {
+    max-width: 600px;
+    margin: auto;
+    list-style: none;
+    padding: 0;
+}
+
+.dept-poly-applicant-v1__study-list li {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Career */
+
+.dept-poly-applicant-v1__career-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.dept-poly-applicant-v1__career-grid div {
+    background: #eef2ff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Conditions */
+
+.dept-poly-applicant-v1__conditions {
+    background: #f9fafb;
+}
+
+.dept-poly-applicant-v1__conditions-box {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* Apply */
+
+.dept-poly-applicant-v1__apply-box {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    padding: 50px;
+    border-radius: 15px;
+}
+/* ===== Namespace: dept-applicant-video-v1 ===== */
+.dept-applicant-video-fallback {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.dept-applicant-video-fallback__wrapper {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.dept-applicant-video-fallback__wrapper img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.dept-applicant-video-fallback__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 60px;
+    color: white;
+    background: rgba(0,0,0,0.6);
+    padding: 20px 30px;
+    border-radius: 50%;
+    pointer-events: none;
+}
+

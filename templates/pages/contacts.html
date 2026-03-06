@@ -1,0 +1,75 @@
+
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Контакты{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/contacts.css' %}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+{% endblock %}
+
+{% block content %}
+
+<section class="contacts-hero">
+  <div class="contacts-hero-inner">
+    <h1>Связаться с нами</h1>
+    <p>Есть вопрос, идея или баг? Пиши — отвечаем быстрее, чем обновляется лента новостей.</p>
+  </div>
+</section>
+
+<section class="contacts-grid">
+
+  <div class="contact-card">
+    <div class="icon"><i class="fa-solid fa-phone"></i></div>
+    <h3>Телефон</h3>
+    <p>+996 (700) 123-456</p>
+  </div>
+
+  <div class="contact-card">
+    <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+    <h3>Email</h3>
+    <p>support@polygraphy.kg</p>
+  </div>
+
+  <div class="contact-card">
+    <div class="icon"><i class="fa-brands fa-telegram"></i></div>
+    <h3>Telegram</h3>
+    <p>@polygraphy_support</p>
+  </div>
+
+  <div class="contact-card">
+    <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+    <h3>Адрес</h3>
+    <p>г. Бишкек, ул. Примерная, 12</p>
+  </div>
+
+</section>
+
+<section class="contact-form-section">
+  <div class="contact-form-card">
+    <h2>Написать сообщение</h2>
+
+    <form method="post">
+      {% csrf_token %}
+
+      <div class="form-group">
+        <label>Имя</label>
+        <input type="text" name="name" placeholder="Как тебя зовут?" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Куда ответить?" required>
+      </div>
+
+      <div class="form-group">
+        <label>Сообщение</label>
+        <textarea name="message" rows="4" placeholder="Опиши вопрос" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Отправить</button>
+    </form>
+  </div>
+</section>
+
+{% endblock %}
